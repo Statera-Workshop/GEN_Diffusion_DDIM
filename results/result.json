@@ -1,0 +1,16 @@
+{
+ "name": "gen_ddim",
+ "group": "GEN",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged",
+ "metric": "FD",
+ "value": 3.7188,
+ "chance": 584.4215,
+ "first10_loss": 0.01475,
+ "last10_loss": 0.00749,
+ "gpu_h": 1.32,
+ "gpu": "0",
+ "date": "2026-12-14 09:41",
+ "notes": "steps 20000/20000, FD curve [9.9, 4.2, 3.1, 3.7]"
+}
